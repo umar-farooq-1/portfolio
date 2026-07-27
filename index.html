@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Premium personal portfolio website of Muhammad Umar Farooq, a software engineering student and aspiring full stack developer."
+    />
+    <meta name="theme-color" content="#1C1C1C" />
+    <title>Muhammad Umar Farooq | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loading-screen" aria-hidden="true">
+      <div class="loader"></div>
+    </div>
+
+    <div id="particles-js"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="navbar">
+      <a href="#home" class="brand">Umar <span>Farooq</span></a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="floating-socials" aria-label="Social links">
+      <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="mailto:87umarfarooq@gmail.com" aria-label="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+    </div>
+
+    <main>
+      <section id="home" class="hero section">
+        <div class="hero-content" data-aos="fade-right">
+          <p class="eyebrow">Software Engineering Student</p>
+          <h1>
+            Hi, I'm <span>Muhammad Umar Farooq</span>
+          </h1>
+          <p class="typed-line">
+            <span class="typing"></span>
+          </p>
+          <p class="hero-description">
+            A passionate Software Engineering student who enjoys building beautiful responsive websites and learning modern technologies.
+          </p>
+          <div class="hero-buttons">
+            <a href="assets/resume.pdf" class="btn btn-primary" download>Download CV</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            <a href="mailto:87umarfarooq@gmail.com" class="btn btn-ghost">Hire Me</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong data-count="4">0</strong>
+              <span>Months Experience</span>
+            </div>
+            <div>
+              <strong data-count="6">0</strong>
+              <span>Projects Built</span>
+            </div>
+            <div>
+              <strong data-count="3">0</strong>
+              <span>Core Skills</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual" data-aos="fade-left">
+          <div class="profile-card">
+            <img src="images/umar.jpg" alt="Muhammad Umar Farooq" />
+            <div class="glow-ring"></div>
+            <div class="floating-badge">Available for Freelance</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">About Me</p>
+          <h2>Crafting modern digital experiences</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card glass-card" data-aos="fade-right">
+            <p>
+              I am a passionate Software Engineering student with excellent communication skills and a strong desire to learn modern technologies. I enjoy creating responsive websites and continuously improving my programming skills. I believe in hard work, teamwork, honesty, and continuous learning.
+            </p>
+            <p>
+              My goal is to become a successful Full Stack Developer and work with international software companies.
+            </p>
+          </div>
+          <div class="info-card glass-card" data-aos="fade-left">
+            <ul class="info-list">
+              <li><span>Full Name</span><strong>Muhammad Umar Farooq</strong></li>
+              <li><span>Age</span><strong>18 Years</strong></li>
+              <li><span>Date of Birth</span><strong>12 August 2007</strong></li>
+              <li><span>Nationality</span><strong>Pakistani</strong></li>
+              <li><span>Marital Status</span><strong>Single</strong></li>
+              <li><span>Languages</span><strong>Urdu, English</strong></li>
+              <li><span>Address</span><strong>Surjani Town 5D L878, Karachi</strong></li>
+              <li><span>Phone</span><strong>0307-0229030</strong></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section objective">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">Objective</p>
+          <h2>Driven to grow and contribute</h2>
+        </div>
+        <div class="objective-card glass-card" data-aos="fade-up">
+          <p>
+            A dedicated and hardworking individual with strong communication skills and a passion for learning. Seeking a challenging opportunity where I can apply my technical skills, gain valuable experience, and contribute to organizational success while continuously growing as a Software Engineer.
+          </p>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">Education</p>
+          <h2>Academic journey</h2>
+        </div>
+        <div class="timeline" data-aos="fade-up">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <h3>Matriculation</h3>
+              <p class="timeline-meta">Science (Computer) · The Nice School · 2024</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <h3>Intermediate</h3>
+              <p class="timeline-meta">Commerce · Islamia Government College · 2025 · Currently Studying</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <h3>Higher Diploma in Software Engineering (HDSE)</h3>
+              <p class="timeline-meta">Aptech Learning · Enrolled</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">Experience</p>
+          <h2>Professional experience</h2>
+        </div>
+        <div class="experience-grid">
+          <div class="experience-card glass-card" data-aos="zoom-in">
+            <div class="card-icon"><i class="fas fa-briefcase"></i></div>
+            <h3>Star BPO</h3>
+            <p class="experience-meta">Worked for 4 Months</p>
+            <ul>
+              <li>Customer Support</li>
+              <li>Communication</li>
+              <li>Client Handling</li>
+              <li>Problem Solving</li>
+              <li>Teamwork</li>
+              <li>Time Management</li>
+              <li>Working under Pressure</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">Skills</p>
+          <h2>Technologies and strengths</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skills-column">
+            <div class="skill-item" data-aos="fade-up">
+              <div class="skill-row"><span>HTML5</span><strong>95%</strong></div>
+              <div class="skill-bar"><span data-width="95"></span></div>
+            </div>
+            <div class="skill-item" data-aos="fade-up">
+              <div class="skill-row"><span>CSS3</span><strong>92%</strong></div>
+              <div class="skill-bar"><span data-width="92"></span></div>
+            </div>
+            <div class="skill-item" data-aos="fade-up">
+              <div class="skill-row"><span>JavaScript</span><strong>88%</strong></div>
+              <div class="skill-bar"><span data-width="88"></span></div>
+            </div>
+            <div class="skill-item" data-aos="fade-up">
+              <div class="skill-row"><span>Bootstrap</span><strong>90%</strong></div>
+              <div class="skill-bar"><span data-width="90"></span></div>
+            </div>
+          </div>
+          <div class="skills-column">
+            <div class="skill-item" data-aos="fade-up">
+              <div class="skill-row"><span>React</span><strong>80%</strong></div>
+              <div class="skill-bar"><span data-width="80"></span></div>
+            </div>
+            <div class="skill-item" data-aos="fade-up">
+              <div class="skill-row"><span>Git</span><strong>85%</strong></div>
+              <div class="skill-bar"><span data-width="85"></span></div>
+            </div>
+            <div class="skill-item" data-aos="fade-up">
+              <div class="skill-row"><span>GitHub</span><strong>84%</strong></div>
+              <div class="skill-bar"><span data-width="84"></span></div>
+            </div>
+            <div class="skill-item" data-aos="fade-up">
+              <div class="skill-row"><span>C++</span><strong>78%</strong></div>
+              <div class="skill-bar"><span data-width="78"></span></div>
+            </div>
+          </div>
+          <div class="skills-column">
+            <div class="skill-item" data-aos="fade-up">
+              <div class="skill-row"><span>MS Office</span><strong>90%</strong></div>
+              <div class="skill-bar"><span data-width="90"></span></div>
+            </div>
+            <div class="skill-item" data-aos="fade-up">
+              <div class="skill-row"><span>Communication Skills</span><strong>94%</strong></div>
+              <div class="skill-bar"><span data-width="94"></span></div>
+            </div>
+            <div class="skill-item" data-aos="fade-up">
+              <div class="skill-row"><span>Problem Solving</span><strong>92%</strong></div>
+              <div class="skill-bar"><span data-width="92"></span></div>
+            </div>
+            <div class="skill-item" data-aos="fade-up">
+              <div class="skill-row"><span>Time Management</span><strong>90%</strong></div>
+              <div class="skill-bar"><span data-width="90"></span></div>
+            </div>
+            <div class="skill-item" data-aos="fade-up">
+              <div class="skill-row"><span>Teamwork</span><strong>93%</strong></div>
+              <div class="skill-bar"><span data-width="93"></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card glass-card" data-aos="fade-up">
+            <div class="card-icon"><i class="fas fa-globe"></i></div>
+            <h3>Portfolio Website</h3>
+            <p>Elegant personal portfolio using modern front-end technologies.</p>
+            <a href="#home">View Project</a>
+          </article>
+          <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="card-icon"><i class="fas fa-users"></i></div>
+            <h3>Student Management System</h3>
+            <p>Structured system for handling student records and academic data.</p>
+            <a href="#contact">View Project</a>
+          </article>
+          <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="card-icon"><i class="fas fa-calculator"></i></div>
+            <h3>Calculator App</h3>
+            <p>Responsive calculator with a clean interface and fast interactions.</p>
+            <a href="#contact">View Project</a>
+          </article>
+          <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="card-icon"><i class="fas fa-cloud-sun"></i></div>
+            <h3>Weather App</h3>
+            <p>Real-time weather experience built with a polished UI.</p>
+            <a href="#contact">View Project</a>
+          </article>
+          <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="card-icon"><i class="fas fa-list-check"></i></div>
+            <h3>Todo App</h3>
+            <p>A practical task manager for daily planning and simplicity.</p>
+            <a href="#contact">View Project</a>
+          </article>
+          <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="500">
+            <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+            <h3>Responsive Landing Page</h3>
+            <p>High-converting landing page crafted with premium design principles.</p>
+            <a href="#contact">View Project</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">Services</p>
+          <h2>How I can support your goals</h2>
+        </div>
+        <div class="services-grid">
+          <div class="service-card glass-card" data-aos="fade-up">
+            <i class="fas fa-code"></i>
+            <h3>Web Development</h3>
+            <p>Modern websites tailored to your business and audience.</p>
+          </div>
+          <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="100">
+            <i class="fas fa-mobile-screen"></i>
+            <h3>Responsive Website Design</h3>
+            <p>Interfaces that look extraordinary on every screen size.</p>
+          </div>
+          <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="200">
+            <i class="fas fa-palette"></i>
+            <h3>Frontend Development</h3>
+            <p>Focused on performance, accessibility, and elegant interaction.</p>
+          </div>
+          <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="300">
+            <i class="fas fa-pen-ruler"></i>
+            <h3>UI Design</h3>
+            <p>Visual systems that blend clarity, luxury, and usability.</p>
+          </div>
+          <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="400">
+            <i class="fas fa-screwdriver-wrench"></i>
+            <h3>Website Maintenance</h3>
+            <p>Reliable support to keep your online presence fresh and functional.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something remarkable</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-details glass-card" data-aos="fade-right">
+            <h3>Contact Information</h3>
+            <ul>
+              <li><i class="fas fa-phone"></i><span>0307-0229030</span></li>
+              <li><i class="fas fa-envelope"></i><span>87umarfarooq@gmail.com</span></li>
+              <li><i class="fab fa-github"></i><span>GitHub</span></li>
+              <li><i class="fab fa-linkedin"></i><span>LinkedIn</span></li>
+              <li><i class="fab fa-whatsapp"></i><span>0307-0229030</span></li>
+              <li><i class="fas fa-location-dot"></i><span>Surjani Town, Karachi</span></li>
+            </ul>
+          </div>
+          <form class="contact-form glass-card" data-aos="fade-left">
+            <div class="input-group">
+              <input type="text" name="name" placeholder="Your Name" required />
+            </div>
+            <div class="input-group">
+              <input type="email" name="email" placeholder="Your Email" required />
+            </div>
+            <div class="input-group">
+              <input type="text" name="subject" placeholder="Subject" required />
+            </div>
+            <div class="input-group">
+              <textarea name="message" rows="5" placeholder="Write your message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <button class="scroll-top" aria-label="Scroll to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <footer>
+      <p>© 2026 Muhammad Umar Farooq</p>
+      <p>Designed with ❤️ by Umar Farooq</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.8.0/lib/typed.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
